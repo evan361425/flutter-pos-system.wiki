@@ -8,3 +8,5 @@ Workflows should be:
     - Release content will copy from `vX.X.X-1`
 3. Trigger workflow **Deploy to Play Store** in `lane` equals `promote_to_production` promote _beta_ to _production_ APP
 4. Go to Play Store to manually publish it.
+
+Latest update by [PR](https://github.com/evan361425/flutter-pos-system/pull/97)
